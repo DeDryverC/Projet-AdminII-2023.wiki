@@ -8,6 +8,8 @@ Auteur: Cédric De Dryver | 2TL2
     - Un intranet de type “ERP” pour permettre un meilleure gestion interne ainsi qu‘un espace de travail pour les employées de WoodyToys. Un ERP est un service de plus en plus utilisé dans les entreprise, elle permet de centraliser:
         - Les contacts,
         - Les bons de ventes générés,
+***
+
         - Les bons d’achats effectués,
         - les stocks / produits,
         - La gestion du personnel,
@@ -44,5 +46,9 @@ Auteur: Cédric De Dryver | 2TL2
 
 ## Identification des choix architecturaux à poser :**
 ## Choix des solutions logicielles:**
+
+
+***
+### Références: 
 
 [^1]: My reference.
