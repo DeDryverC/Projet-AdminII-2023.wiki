@@ -8,8 +8,6 @@ Auteur: Cédric De Dryver | 2TL2
     - Un intranet de type “ERP” pour permettre un meilleure gestion interne ainsi qu‘un espace de travail pour les employées de WoodyToys. Un ERP est un service de plus en plus utilisé dans les entreprise, elle permet de centraliser:
         - Les contacts,
         - Les bons de ventes générés,
-***
-
         - Les bons d’achats effectués,
         - les stocks / produits,
         - La gestion du personnel,
@@ -44,7 +42,13 @@ Auteur: Cédric De Dryver | 2TL2
 
     - **Sécurité:** Comme il y a une gestion d’utilisateurs & un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel a la base de donnée qui se trouvera dans une zone plus sécurisé, comme une “Trusted Zone”. (Ref 4.)
 
-## Identification des choix architecturaux à poser :**
+## Identification des choix architecturaux à poser [^5] : 
+A quoi faut-il penser ?
+- ** Positionnement des services** : Les différents services, tels que le serveur web, la base de donnée et tout service qui pourraient nous être utile, devraient-ils être sur la même instance, et / ou sur le même serveur ? C'est un choix que l'on peut questionner. L'avantage principal de séparer les deux est d'éviter tout risque de faille de sécurité, et ainsi la renforcer. Cela dépendra donc des exigences en terme de sécurité et le budget (demander plus d'instance ou de serveur coûte plus cher a louer et maintenir. On peut également parler de charge de trafic qui pourrait influencer ce choix, si les estimations de charge de trafic sur les sites sont important, il est préférable de séparer les services sur plusieurs instances et ou serveurs différent.
+
+- ** Communication inter-services**: La communications entre les services peut se faire en local mais également sur plusieurs serveur différents. Cependant il est plus simple a faire une connexion local que une connexion distante entre plusieurs service, la sécurité et les performance seront également plus intéressante en local. 
+
+-
 ## Choix des solutions logicielles:**
 
 
@@ -52,3 +56,4 @@ Auteur: Cédric De Dryver | 2TL2
 ### Références: 
 
 [^1]: My reference.
+- [5^] https://kinsta.com/fr/blog/architecture-application-web/
