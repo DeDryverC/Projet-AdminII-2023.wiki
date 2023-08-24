@@ -1,11 +1,11 @@
 Auteur: Cédric De Dryver | 2TL2
 ## Identification des demandes fonctionnelles énoncés dans le cahier des charges:
 - Mise en place de 3 sites internet:
-    - Un site vitrine en type “statique” afin de présenter les différents produit que propose WoodyToys. Il n’y a pas besoin ici d’un site de type “dynamique” car WoodyToys est plutôt orienté B2B et non pas B2C.
+    - Un site vitrine en type “statique” afin de présenter les différents produits que propose WoodyToys. Il n’y a pas besoin ici d’un site de type “dynamique” car WoodyToys est plutôt orienté B2B et non pas B2C.
 
-    - Un site de vente en ligne de type “dynamique” pour permettre un flux de vente en ligne réservé aux revendeurs / partenaires commerciaux de WoodyToys (B2B).
+    - Un site de vente en ligne de type “dynamique” pour permettre un flux de vente en ligne réservée aux revendeurs / partenaires commerciaux de WoodyToys (B2B).
 
-    - Un intranet de type “ERP” pour permettre un meilleure gestion interne ainsi qu‘un espace de travail pour les employées de WoodyToys. Un ERP est un service de plus en plus utilisé dans les entreprise, elle permet de centraliser:
+    - Un intranet de type “ERP” pour permettre une meilleure gestion interne ainsi qu‘un espace de travail pour les employées de WoodyToys. Un ERP est un service de plus en plus utilisé dans les entreprises, elle permet de centraliser:
         - Les contacts,
         - Les bons de ventes générés,
         - Les bons d’achats effectués,
@@ -15,73 +15,86 @@ Auteur: Cédric De Dryver | 2TL2
         - La gestion de la comptabilité
         - Et plus encore…
             
-            Un ERP permet de mieux visualiser plusieurs données (parfois imbriquées entres elles) sans avoir besoin de compétences technique & que ce soit lus simple que de naviguer entre plusieurs feuilles d’un tableur (comme par exemple Excel). Elle permet également de voir les évolutions des données au fil du temps[^1].
+            Un ERP permet de mieux visualiser plusieurs données (parfois imbriquées entre elles) sans avoir besoin de compétences technique & que ce soit lu simple que de naviguer entre plusieurs feuilles d’un tableur (comme par exemple Excel). Elle permet également de voir les évolutions des données au fil du temps[^1].
             
-- Mise en place d’une base de donnée:
-    - Cette base de données sera utilisé pour le site de vente en ligne ainsi que pour l’intranet. Elle servira de base de donnée commune a ces 2 services.
+- Mise en place d’une base de données:
+    - Cette base de données sera utilisée pour le site de vente en ligne ainsi que pour l’intranet. Elle servira de base de données communes à ces 2 services.
 
 ## Identification des besoins technique des demandes fonctionnelles énoncé ci-dessus:**
 
 - Site internet vitrine de type “statique”:
-    - **Conception**: Page statique en HTML qui présente une liste de produits WoodyToys. Les produits seront défini & figé dans le code HTML.
 
-    - **Affichage**: L’affichage, principalement géré par le CSS, devra être simple, agréable et attirant pour l’utilisateur. L’utilisation de la librairie gratuite Bootstrap est recommandé pour cette tâche.
+    - **Conception**: Page statique en HTML qui présente une liste de produits WoodyToys. Les produits seront définis & figés dans le code HTML.
 
-    - **Expérience** Utilisateur: L’utilisateur devra pouvoir s’y retrouver facilement, donc pas une multitude de page inutile. Un accueil, une liste de produit & un About Us sera suffisant. La navigation dans le site doit se faire simplement & qu’elle soit très rapide. Pensez également aux personnes a handicap.
+    - **Affichage**: L’affichage, principalement géré par le CSS, devra être simple, agréable et attirant pour l’utilisateur. L’utilisation de la librairie gratuite Bootstrap est recommandée pour cette tâche.
 
-    - **Sécurité**: Un certificat SSL est fortement recommandé pour ce site. Un simple site HTTPS est un facteur de sécurité du point de vue des client, si ce facteur n’est pas présent, cela pourrait engendrer une perte de lead / vente, car le client n’aurait pas confiance (Ref 2.). Il faut également que le site soit accessible au grand public, et donc de le mettre dans une zone prévu a cet effet, comme par exemple une zone DMZ qui permettra au grand public d’accéder au site, tout en renforçant la sécurité en plaçant un pare-feu entre la zone DMZ et la zone interne. (Ref 3).
+    - **Expérience** Utilisateur: L’utilisateur devra pouvoir s’y retrouver facilement, donc pas une multitude de pages inutiles. Un accueil, une liste de produits & un About Us sera suffisant. La navigation dans le site doit se faire simplement & qu’elle soit très rapide. Pensez également aux personnes à handicap.
+
+    - **Sécurité**: Un certificat SSL est fortement recommandé pour ce site. Un simple site HTTPS est un facteur de sécurité du point de vue des clients, si ce facteur n’est pas présent, cela pourrait engendrer une perte de lead / vente, car le client n’aurait pas confiance (Ref 2.). Il faut également que le site soit accessible au grand public, et donc de le mettre dans une zone prévue à cet effet, comme par exemple une zone DMZ qui permettra au grand public d’accéder au site, tout en renforçant la sécurité en plaçant un pare-feu entre la zone DMZ et la zone interne. (Ref 3).
 
 - Site internet vente en ligne de type “dynamique”:
-    - **Conception:** Site dynamique qui requiert du développement dans le langage suivant: PHP (déterminé dans le cahier des charges). Ce site servira a afficher et vendre des produit de WoodyToys en ligne, cela nécessite donc un compte client et donc une gestion d’utilisateur. Les pages dynamiques communiqueront avec une base de donnée MySql (déterminé également dans le cahier des charges).
 
-    - **Affichage**: Il va falloir mettre en place une gestion de compte, afin que les client et autre utilisateurs puisse consulter & gérer leurs données personnelles. Les clients devront pouvoir voir une description du produit ainsi qu’une ou plusieurs photo du produit. L’utilisation de la librairie gratuite Bootstrap est également recommandé pour cette tâche.
+    - **Conception:** Site dynamique qui requiert du développement dans le langage suivant: PHP (déterminé dans le cahier des charges). Ce site servira aa afficher et vendre des produits de WoodyToys en ligne, cela nécessite donc un compte client et donc une gestion d’utilisateur. Les pages dynamiques communiqueront avec une base de données MySql (déterminé également dans le cahier des charges).
 
-    - **Expérience Utilisateur:** L’Utilisateur devra donc avoir accès aux données de son compte. Les produits devront être affiché sous forme de liste, trié et avoir une fonctionnalité de recherche par nom, et il doit être possible de consulter toutes les informations d’un produit si l’on souhaite (via un boutons sur la liste des produits par exemple), ainsi qu’un système pour selectionner les produits que l’utilisateur souhaite acheter. Il devra y avoir un onglet “panier” pour retrouver les articles sélectionnés, afin de pouvoir confirmer la commande et procéder au payement.
+    - **Affichage**: Il va falloir mettre en place une gestion de compte, afin que les clients et autres utilisateurs peut consulter & gérer leurs données personnelles. Les clients devront pouvoir voir une description du produit ainsi qu’une ou plusieurs photos du produit. L’utilisation de la librairie gratuite Bootstrap est également recommandée pour cette tâche.
 
-    - **Base de donnée:** Ce site internet devra recevoir les informations de la base de données internet en MySql. Elle devra pouvoir rechercher les informations des comptes clients, les produits qui seront affiché et possible d’acheter. Le site générera également des données telles que les paniers des clients, et les bons de commandes. La gestion des comptes clients et la gestion des commandes se fera via l’ERP.
+    - **Expérience Utilisateur:** L’Utilisateur devra donc avoir accès aux données de son compte. Les produits devront être affichés sous forme de liste, trié et avoir une fonctionnalité de recherche par nom, et il doit être possible de consulter toutes les informations d’un produit si l’on souhaite (via un bouton sur la liste des produits par exemple), ainsi qu’un système pour sélectionner les produits que l’utilisateur souhaite acheter. Il devra y avoir un onglet “panier” pour retrouver les articles sélectionnés, afin de pouvoir confirmer la commande et procéder au paiement.
 
-    - **Sécurité:** Comme il y a une gestion d’utilisateurs & un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel a la base de donnée qui se trouvera dans une zone plus sécurisé, comme une “Trusted Zone”. (Ref 4.)
+    - **Base de données:** Ce site internet devra recevoir les informations de la base de données internet en MySql. Elle devra pouvoir rechercher les informations des comptes clients, les produits qui seront affichés et possible d’acheter. Le site générera également des données telles que les paniers des clients, et les bons de commande. La gestion des comptes clients et la gestion des commandes se fera via l’ERP.
+
+    - **Sécurité:** Comme il y a une gestion d’utilisateurs & un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel à la base de données qui se trouvera dans une zone plus sécurisée, comme une “Trusted Zone”. (Ref 4.)
+
 
 ## Identification des choix architecturaux à poser [^5] : 
+
 A quoi faut-il penser ?
-- ** Positionnement des services** : Les différents services, tels que le serveur web, la base de donnée et tout service qui pourraient nous être utile, devraient-ils être sur la même instance, et / ou sur le même serveur ? C'est un choix que l'on peut questionner. L'avantage principal de séparer les deux est d'éviter tout risque de faille de sécurité, et ainsi la renforcer. Cela dépendra donc des exigences en terme de sécurité et le budget (demander plus d'instance ou de serveur coûte plus cher a louer et maintenir. On peut également parler de charge de trafic qui pourrait influencer ce choix, si les estimations de charge de trafic sur les sites sont important, il est préférable de séparer les services sur plusieurs instances et ou serveurs différent.
 
-- ** Communication inter-services**: La communications entre les services peut se faire en local mais également sur plusieurs serveur différents. Cependant il est plus simple a faire une connexion local que une connexion distante entre plusieurs service, la sécurité et les performance seront également plus intéressante en local. 
+- ** Positionnement des services** : Les différents services, tels que le serveur web, la base de données et tout service qui pourraient nous être utile, devraient-ils être sur la même instance, et / ou sur le même serveur ? C'est un choix que l'on peut questionner. L'avantage principal de séparer les deux est d'éviter tout risque de faille de sécurité, et ainsi la renforcer. Cela dépendra donc des exigences en termes de sécurité et le budget (demander plus d'instance ou de serveur coûte plus cher à louer et maintenir. On peut également parler de charge de trafic qui pourrait influencer ce choix, si les estimations de charge de trafic sur les sites sont importantes, il est préférable de séparer les services sur plusieurs instances et ou serveurs diffèrent.
 
-- ** Proxy **: Un proxy est un composant logiciel informatique, qui va être utilisé pour faciliter, surveiller les échanges entre deux hôtes. L'utilisation ici d'un proxy serait utile notamment pour filtrer le trafic malveillant, mettre en cache les reqûetes et donc obtenir de meilleures performance. On peut également évoquer la mise en place d'un reverse proxy, qui va faire l'inverse d'un proxy. Il est très pratique dans le cas ou plusieurs services web sont sur un même serveur, car il va gérer lui même la requête et rediriger vers le bon serveur, en pointant une même adresse IP, tout dépendra du nom de domaine. C'est un avantage niveau sécurité car cela permet de protéger les ressources internes.
+- ** Communication inter-services**: La communication entre les services peut se faire en local mais également sur plusieurs serveurs différents. Cependant il est plus simple à faire une connexion locale qu'une connexion distante entre plusieurs services, la sécurité et les performances sera également plus intéressante en local. 
+
+- ** Proxy **: Un proxy est un composant logiciel informatique, qui va être utilisé pour faciliter, surveiller les échanges entre deux hôtes. L'utilisation ici d'un proxy serait utile notamment pour filtrer le trafic malveillant, mettre en cache les requêtes et donc obtenir de meilleures performances. On peut également évoquer la mise en place d'un reverse proxy, qui va faire l'inverse d'un proxy. Il est très pratique dans le cas où plusieurs services web seraient sur un même serveur, car il va gérer lui-même la requête et rediriger vers le bon serveur, en pointant une même adresse IP, tout dépendra du nom de domaine. C'est un avantage niveau sécurité car cela permet de protéger les ressources internes.
 
 ### Justifications des choix architecturaux.
 
 Mettre tout sur un serveur, et mettre nos services sur plusieurs instances différentes est un choix conséquent dans l'architecture d'un serveur web.
+
 Il existe donc 2 options:
-1. Tout mettre sur un même serveur : Cette options est plus accessible en terme d'infrastructure, de budget, et de sécurité. Cela dépend de la taille de l'infrastructure, des besoins et attentes en terme de charge des services. Tout sera donc installé sur un même serveur physique ou cloud. Elle est plsu légère en terme de budget car cela nécessite qu'un seul serveur (à louer ou acheter), et s'en suit le cout de maintenabilité d'un seul serveur par rapport a plusieurs serveurs. Néanmoins, si une charge de trafic importante est attendu sur les services, alors cette options est a éviter car cela pourrait créer des trouble de performances dans le cas de pics de trafic ou de nombre de reqûetes trop importante. Le serveur pourrait faire ce que redoute beaucoup de client: ne plus savoir répondre intégralement, car les ressources de la machines serait donc partagés.
-2. Répartir les services sur plusieurs serveurs : Une options qui est plus couteuse, mais plus certaines en terme de charge de trafic, de performance et de sécurité. Cela rajoute une couche pour les individus malveillant qui n'auront pas accès a l'intégralité des ressources si ils arrivent a pénétrer dans un serveur. Les capacités des services serait décuplé car ils auront une ressource hardware personnelle, et donc il pourrait mieux gérer le trafic même en cas de pic inhabituel. Cependant cela demande plus de travail, que se soit d'installation, de maintenance ou de prix d'infrastructure.
 
-Solutions : Woodytoys est une petite entreprise qui ne s'attend pas a une charge énorme. Elle sert principalement des clients qui font du b2b et non du b2c qui serait plus problématique dans ce cas. En tant que modèle b2b, on s'attend pas a avoir un pic énorme d'utilisateur connecté en même temps. Cependant, par rapport a la sécurité, il est possible de délimité les services sur un même serveur, grâce a la conteneurisation des services. Nous pourrions donc faire plusieurs conteneurs pour ainsi séparer nos services afin qu'ils n'aient pas accès a toutes les ressource.
+1. Tout mettre sur un même serveur : Cette option est plus accessible en matière d'infrastructure, de budget, et de sécurité. Cela dépend de la taille de l'infrastructure, des besoins et attentes en matière de charge des services. Tout sera donc installé sur un même serveur physique ou cloud. Elle est plus légère en matière de budget car cela nécessite qu'un seul serveur (à louer ou acheter), et s'en suit le cout de maintenabilité d'un seul serveur par rapport à plusieurs serveurs. Néanmoins, si une charge de trafic importante est attendue sur les services, alors cette option est à éviter car cela pourrait créer des troubles de performances dans le cas de pics de trafic ou de nombre de requêtes trop importante. Le serveur pourrait faire ce que redoute beaucoup de clients: ne plus savoir répondre intégralement, car les ressources de la machine serait donc partagée.
 
-### Communication entre les serveur web / base de donnée et proxy:
+2. Répartir les services sur plusieurs serveurs : Une option qui est plus couteuse, mais plus certaine en matière de charge de trafic, de performance et de sécurité. Cela rajoute une couche pour les individus malveillants qui n'auront pas accès a l'intégralité des ressources s'ils arrivent à pénétrer dans un serveur. Les capacités des services seraient décuplées auront une ressource hardware personnelle, et donc il pourrait mieux gérer le trafic même en cas de pic inhabituel. Cependant cela demande plus de travail, que ce soit de l'installation, de maintenance ou de prix d'infrastructure.
 
-Le choix de la communication entre les services et le proxy sont un point important dans l'architecture d'un serveur web.
+Solutions : Woodytoys est une petite entreprise qui ne s'attend pas à une charge énorme. Elle sert principalement des clients qui font du b2b et non du b2c qui serait plus problématique dans ce cas. En tant que modèle b2b, on ne s'attend pas à avoir un pic énorme d'utilisateur connecté en même temps. Cependant, par rapport a la sécurité, il est possible de délimité les services sur un même serveur, grâce a la conteneurisation des services. Nous pourrions donc faire plusieurs conteneurs pour ainsi séparer nos services afin qu'ils n'aient pas accès à toutes les ressources.
 
-- La communication entre les service [6]: Il est important que les services puissent communiquer entre eux, sinon aucune donné ne serait accessible depuis la base de donnée, et le serveur web a besoin d'avoir une instance PHP pour pouvoir afficher les pages correctement. Comme la solution choisi plus tôt est docker, une fonctionnalité importante pourrait nous être utile dans ce cas: Les réseaux docker. Docker nous permet de communiquer entre les différent service via un réseau qu'on peut paramétrer, et ainsi faire des ponts entre nos différents services pour qu'ils puissent partager certaines ressources.
+### Communication entre les serveurs web / base de données et proxy:
 
-- Le reverse proxy: Le reverse proxy pour notre solution est un choix adapté, car il permet plusieurs chose:
-     - La gestion de charge. Le reverse proxy permet de distribuer la charge de trafic vers différents serveurs et éviter la surcharge sur l'un d'entre eux, dans la limite des capacité de notre serveur. Il peut également s'assurer de l'état des serveurs web et agir en conséquence.
-     - Sécurité: Il permet de filtrer les reqûete et ainsi eviter des attaques malveillante sur nos service.  Il permet également de mettre un voile sur l'infrastructure de notre service et ainsi cacher certains aspect aux hosts exterieurs.
+Le choix de la communication entre les services et le proxy est un point important dans l'architecture d'un serveur web.
+
+- La communication entre les services [6]: Il est important que les services puissent communiquer entre eux, sinon aucun donné ne serait accessible depuis la base de données, et le serveur web a besoin d'avoir une instance PHP pour pouvoir afficher les pages correctement. Comme la solution choisie plus tôt est docker, une fonctionnalité importante pourrait nous être utile dans ce cas: Les réseaux docker. Docker nous permet de communiquer entre les différents services via un réseau qu'on peut paramétrer, et ainsi faire des ponts entre nos différents services pour qu'ils puissent partager certaines ressources.
+
+- Le reverse proxy: Le reverse proxy pour notre solution est un choix adapté, car il permet plusieurs choses:
+
+     - La gestion de charge. Le reverse proxy permet de distribuer la charge de trafic vers différents serveurs et éviter la surcharge sur l'un d'entre eux, dans la limite des capacités de notre serveur. Il peut également s'assurer de l'état des serveurs web et agir en conséquence.
+
+     - Sécurité: Il permet de filtrer les requêtes et ainsi éviter des attaques malveillantes sur nos services.  Il permet également de mettre un voile sur l'infrastructure de notre service et ainsi cacher certains aspects aux hosts extérieurs.
+
      - Routage: Le reverse proxy peut être utilisé pour rediriger le trafic vers le bon service, en fonction de l'URL demandé, grâce a un service DNS qui redirige le trafic de plusieurs URL sur un seul et même serveur physique ou cloud.
 
 ## **Choix des solutions logicielles:**
 
-Plusieurs solutions sont possible pour mettre en place un serveur web, certains sont plus compliqué a mettre en place, d'autre ont des avantages significatif, et d'autre on la particularité des communauté très présente derrière afin d'ouvrir cet aspect de l'administration réseaux au grand public. Nous allons nous focalisé ici sur les logiciels de serveur web gratuit, car les options professionnelle payante sous licence (IIS nottamment) sont plutôt réservé a des besoin très spécifique et hors-budget pour l'utilisation prévu dans le cas de Woodytoys.
-Nous allons donc comparer 3 logiciels gratuit qui ont une très grosse part de marché dans le monde du web.
+Plusieurs solutions sont possibles pour mettre en place un serveur web, certains sont plus compliqués à mettre en place, d'autres ont des avantages significatifs, et d'autres on la particularité des communautés très présentes derrière afin d'ouvrir cet aspect de l'administration réseaux au grand public. Nous allons nous focaliser ici sur les logiciels de serveur web gratuit, car les options professionnelles payante sous licence (IIS notamment) sont plutôt réservées à des besoins très spécifiques et hors budget pour l'utilisation prévue dans le cas de Woodytoys.
+
+Nous allons donc comparer 3 logiciels gratuits qui ont une très grosse part de marché dans le monde du web.
+
 1. **Nginx**. 
->    Nginx fait partie des incontournable serveur web, il est très utilisé dans le monde entier. C'est un logiciel libre développé par NGINX Inc et Igor Sysoev sous licence BSD-2-clauses. Sa première version est sortie en 2004 et le logiciel n'a jamais cessé d'évoluer. D'origine Russe, il oscille entre la 1ère et 2ème place de serveur web le plus utilisé au monde, selon Netcraft et W3techs. Il est également très utilisé comme reverse proxy. Il est assez modulaire et offre une certaine optimisation dans son mécanisme, il s'appuie sur des structure de donnée minimale, mais optimal, surtout en ce qui concerne l'allocation a la mémoire. Il est utilisé pour desservir des requête de page static, ainsi que des page dynamique grace a une interface fastCGI vers des serveurs applicatifs avec une technologie de répartition de charge.
+>    Nginx fait partie des incontournables serveurs web, il est très utilisé dans le monde entier. C'est un logiciel libre développé par NGINX Inc et Igor Sysoev sous licence BSD-2-clauses. Sa première version est sortie en 2004 et le logiciel n'a jamais cessé d'évoluer. D'origine Russe, il oscille entre la 1ère et 2ème places de serveur web le plus utilisé au monde, selon Netcraft et W3techs. Il est également très utilisé comme reverse proxy. Il est assez modulaire et offre une certaine optimisation dans son mécanisme, il s'appuie sur des structures de données minimales, mais optimal, surtout en ce qui concerne l'allocation a la mémoire. Il est utilisé pour desservir des requêtes de page statique, ainsi que des pages dynamiques grâce à une interface FastCGI vers des serveurs applicatifs avec une technologie de répartition de charge.
 
 2. **Apache**.
-> Voici le deuxième grand nom des serveurs web, il est très utilisé dans le monde entier a se demander qui a le plus de poids dans ce secteur. Avant l'apparition de Nginx, il régnait en maitre sur Internet, étant le plus gros logiciel de serveur web du monde. Il a été créer en 1995 et maintenu au sein de la fondation Apache. Il possède un large éventail de fonctionnalité, et est également très modulaire. Il est très apprécié pour son filtrage de contenu, la réécriture d'URL et la compression de donnée. Grâce a certain module, il permet de se différencier de ses concurrent, notamment grâce a Httpd Server qui est considéré comme un véritable Proxy. Les possibilité de configuration d'Apache est un de ses principal atout, grâce a sa hiérarchie de fichiers de configuration. Cela permet de gérer les configuration indépendamment, qui est utile pour les hébergeurs qui peuvent ainsi servir plusieurs services de clients différents grâce a un seul serveur HTTP.
+> Voici le deuxième grand nom des serveurs web, il est très utilisé dans le monde entier à se demander qui a le plus de poids dans ce secteur. Avant l'apparition de Nginx, il régnait en maitre sur Internet, étant le plus gros logiciel de serveur web du monde. Il a été créé en 1995 et maintenu au sein de la fondation Apache. Il possède un large éventail de fonctionnalité, et est également très modulaire. Il est très apprécié pour son filtrage de contenu, la réécriture d'URL et la compression de données. Grâce a certains modules, il permet de se différencier de ses concurrents, notamment grâce à Httpd Server qui est considéré comme un véritable Proxy. Les possibilités de configuration d'Apache est un de ses principaux atouts, grâce à sa hiérarchie de fichiers de configuration. Cela permet de gérer les configurations indépendamment, qui est utile pour les hébergeurs qui peuvent ainsi servir plusieurs services de clients différents grâce à un seul serveur HTTP.
 
 3. **Lighttpd**
-> Lighttpd est un logiciel de serveur web, moins connu, mais qui est reconnu comme sécurisé, rapide et flexible. Il a débuté avec sa première version paru en 2009. Il fait partie de la liste des logiciel libre,  écrit en C et distribué selon les termes de la licence BSD. Il est compatible avec plusieurs langage de programmation, comme PHP, Perl, Ruby ainsi que Python, qui sont supporté grâce a FastCGI. Son gros désavantage, principalement par rapport a Apache, c'est de ne pas supporter les fichier .htaccess. Il est moins populaire et par conséquent, sa communauté est plus réduite, ce qui le désavantage de ses concurrents.
+> Lighttpd est un logiciel de serveur web, moins connu, mais qui est reconnu comme sécurisé, rapide et flexible. Il a débuté avec sa première version parue en 2009. Il fait partie de la liste des logiciels libres,  écrits en C et distribués selon les termes de la licence BSD. Il est compatible avec plusieurs langages de programmation, comme PHP, Perl, Ruby ainsi que Python, qui sont supportés grâce à FastCGI. Son gros désavantage, principalement par rapport à Apache, c'est de ne pas supporter les fichiers .htaccess. Il est moins populaire et par conséquent, sa communauté est plus réduite, ce qui le désavantage de ses concurrents.
 
 ### Tableau de comparatif entre les 3 logiciels.
 |Critère| Nginx | Apache  | Lighttpd |
@@ -93,15 +106,16 @@ Nous allons donc comparer 3 logiciels gratuit qui ont une très grosse part de m
 | **Compatibilité OS** | Orienté Linux, moins windows et MacOS | Très compatible avec une large gamme de systeme | Assez compatible (Linux, Windows, MacOS)|
 | **Documentation**  | Complète | Complète | Assez complète |
 
-### Solution choisi:
+### Solution choisit:
 
-Pour une majeur partie des fonctionnalité décrit dans cette analyse, Nginx devance pas mal ces concurrent. Il est peu complexe, permet des fonctionnalités natives comme le reverse proxy. Cet outil est assez documenté et il existe également beaucoup de ressource disponible sur le web afin de configurer selon nos besoin le logiciel Nginx.
+Pour une majeure partie des fonctionnalités décrites dans cette analyse, Nginx devance pas mal ses concurrents. Il est peu complexe, permet des fonctionnalités natives comme le reverse proxy. Cet outil est assez documenté et il existe également beaucoup de ressources disponibles sur le web afin de configurer selon nos besoins le logiciel Nginx.
 
-De plus, Nginx est compatible avec les services de certification HTTPS et notamment Lets Encrypt. De plus, la rapidité et stabilité que propose ce logiciel est un plus pour l'entreprise Woodytoys. Nous pouvons également ajouter que la sécurité que dispose Nginx est un bon de garanti de la fiabilité que sera le service web de l'entreprise.
+De plus, Nginx est compatible avec les services de certification HTTPS et notamment Lets Encrypt. De plus, la rapidité et stabilité que propose ce logiciel est un plus pour l'entreprise Woodytoys. Nous pouvons également ajouter que la sécurité que dispose Nginx est un bon de garantie de la fiabilité que sera le service web de l'entreprise.
 
-En résumé, si l'entreprise est petite et a besoin d'une solution facile à gérer, performante et sécurisée, Nginx est un excellent choix.
+En résumé, si l'entreprise est petite et a besoin d'une solution facile à gérer, performant et sécurisée, Nginx est un excellent choix.
 
-**Cependant**: Les deux autres solution auraient pu également être envisageable pour Woodytoys, cependant d'autre piste d'architecture auraient été a réévaluer et nous aurions du nous orienter vers d'autre choix applicatif.
+**Cependant**: Les deux autres solutions auraient pu également être envisageables pour Woodytoys, cependant d'autre piste d'architecture aurait été à réévaluer et nous aurions dû nous orienter vers d'autres choix applicatifs.
+
 ***
 ## Synthèse de la solution finale et de son architecture : 
 ### Description de l'ensemble et identification des éléments importants de la configuration : 
@@ -109,9 +123,9 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
  - Installation et prise en main.
  - Configuration des différents services web via fichier de configuration Nginx.
  - Configuration du reverse proxy.
- - Définition des nom de serveur dans Nginx.
- - Création des entrés DNS selon les noms de serveur.
- - Ajout des fichiers web dans le repertoire var/www/.
+ - Définition des noms de serveurs dans Nginx.
+ - Création des entrées DNS selon les noms de serveurs.
+ - Ajout des fichiers web dans le répertoire var/www/.
  - Testing du fonctionnement des sites web en HTTP.
  - Configuration HTTPS
  - Créations des certificats HTTPS
