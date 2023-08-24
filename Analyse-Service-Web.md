@@ -78,13 +78,53 @@ Nous allons donc comparer 3 logiciels gratuit qui ont une très grosse part de m
 >    Nginx fait partie des incontournable serveur web, il est très utilisé dans le monde entier. C'est un logiciel libre développé par NGINX Inc et Igor Sysoev sous licence BSD-2-clauses. Sa première version est sortie en 2004 et le logiciel n'a jamais cessé d'évoluer. D'origine Russe, il oscille entre la 1ère et 2ème place de serveur web le plus utilisé au monde, selon Netcraft et W3techs. Il est également très utilisé comme reverse proxy. Il est assez modulaire et offre une certaine optimisation dans son mécanisme, il s'appuie sur des structure de donnée minimale, mais optimal, surtout en ce qui concerne l'allocation a la mémoire. Il est utilisé pour desservir des requête de page static, ainsi que des page dynamique grace a une interface fastCGI vers des serveurs applicatifs avec une technologie de répartition de charge.
 
 2. **Apache**.
-> Voici le deuxième grand nom des serveurs web, il est très utilisé dans le monde entier a se demander qui a le plus de poids dans ce secteur. Avant l'apparition de Nginx, il regnait en maitre sur Internet, etant le plus gros logiciel de serveur web du monde. Il a été créer en 1995 et maintenu au sein de la fondation Apache. Il possède un large éventail de fonctionnalité, et est également très modulaire. Il est très apprécié pour son filtrage de contenu, la réécriture d'URL et la compression de donnée. Grâce a certain module, il permet de se différencier de ses concurrent, notamment grâce a Httpd Server qui est considéré comme un véritable Proxy. Les possibilité de configuration d'Apache est un de ses principal atout, grâce a sa hiérarchie de fichiers de configuration. Cela permet de gérer les configuration indépendamment, qui est utile pour les hébergeurs qui peuvent ainsi servir plusieurs services de clients différents grâce a un seul serveur HTTP.
+> Voici le deuxième grand nom des serveurs web, il est très utilisé dans le monde entier a se demander qui a le plus de poids dans ce secteur. Avant l'apparition de Nginx, il régnait en maitre sur Internet, étant le plus gros logiciel de serveur web du monde. Il a été créer en 1995 et maintenu au sein de la fondation Apache. Il possède un large éventail de fonctionnalité, et est également très modulaire. Il est très apprécié pour son filtrage de contenu, la réécriture d'URL et la compression de donnée. Grâce a certain module, il permet de se différencier de ses concurrent, notamment grâce a Httpd Server qui est considéré comme un véritable Proxy. Les possibilité de configuration d'Apache est un de ses principal atout, grâce a sa hiérarchie de fichiers de configuration. Cela permet de gérer les configuration indépendamment, qui est utile pour les hébergeurs qui peuvent ainsi servir plusieurs services de clients différents grâce a un seul serveur HTTP.
 
 3. **Lighttpd**
 > Lighttpd est un logiciel de serveur web, moins connu, mais qui est reconnu comme sécurisé, rapide et flexible. Il a débuté avec sa première version paru en 2009. Il fait partie de la liste des logiciel libre,  écrit en C et distribué selon les termes de la licence BSD. Il est compatible avec plusieurs langage de programmation, comme PHP, Perl, Ruby ainsi que Python, qui sont supporté grâce a FastCGI. Son gros désavantage, principalement par rapport a Apache, c'est de ne pas supporter les fichier .htaccess. Il est moins populaire et par conséquent, sa communauté est plus réduite, ce qui le désavantage de ses concurrents.
+
+### Tableau de comparatif entre les 3 logiciels.
+|Critère| Nginx | Apache  | Lighttpd |
+|-------|-------|--------|-|
+| **Complexité** | Moyennement complexe| Assez complexe | Simple |
+|**Sécurité**| Très fiable | Mauvaise réputation dans le passé, mais reste très fiable| Connu pour sa sécurité |
+| **Communauté** | Très active, moins importante que Apache | Très active (Apache Software Foundation | Faible communauté |
+| **Modularité** | Très modulaire, reconnu pour cela | Très modulaire ( service httpd )| Très modulaire |
+| **Compatibilité OS** | Orienté Linux, moins windows et MacOS | Très compatible avec une large gamme de systeme | Assez compatible (Linux, Windows, MacOS)|
+| **Documentation**  | Complète | Complète | Assez complète |
+
+### Solution choisi:
+
+Pour une majeur partie des fonctionnalité décrit dans cette analyse, Nginx devance pas mal ces concurrent. Il est peu complexe, permet des fonctionnalités natives comme le reverse proxy. Cet outil est assez documenté et il existe également beaucoup de ressource disponible sur le web afin de configurer selon nos besoin le logiciel Nginx.
+
+De plus, Nginx est compatible avec les services de certification HTTPS et notamment Lets Encrypt. De plus, la rapidité et stabilité que propose ce logiciel est un plus pour l'entreprise Woodytoys. Nous pouvons également ajouter que la sécurité que dispose Nginx est un bon de garanti de la fiabilité que sera le service web de l'entreprise.
+
+En résumé, si l'entreprise est petite et a besoin d'une solution facile à gérer, performante et sécurisée, Nginx est un excellent choix.
+
+**Cependant**: Les deux autres solution auraient pu également être envisageable pour Woodytoys, cependant d'autre piste d'architecture auraient été a réévaluer et nous aurions du nous orienter vers d'autre choix applicatif.
 ***
+## Synthèse de la solution finale et de son architecture : 
+### Description de l'ensemble et identification des éléments importants de la configuration : 
+ - Chercher une image stable et viable de Nginx sur le site de docker.
+ - Installation et prise en main.
+ - Configuration des différents services web via fichier de configuration Nginx.
+ - Configuration du reverse proxy.
+ - Définition des nom de serveur dans Nginx.
+ - Création des entrés DNS selon les noms de serveur.
+ - Ajout des fichiers web dans le repertoire var/www/.
+ - Testing du fonctionnement des sites web en HTTP.
+ - Configuration HTTPS
+ - Créations des certificats HTTPS
+ - Testing du fonctionnement des sites web en HTTPS.
+
 ### Références: 
 
 [^1]: My reference.
 - [5^] https://kinsta.com/fr/blog/architecture-application-web/
 6 -https://docs.docker.com/network/
+
+tableau
+https://access.redhat.com/documentation/fr-fr/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_setting-apache-http-server
+https://fr.wikipedia.org/wiki/Apache_Software_Foundation
+https://progsoft.net/fr/software/lighttpd
+http://nginx.org/en/docs/windows.html
