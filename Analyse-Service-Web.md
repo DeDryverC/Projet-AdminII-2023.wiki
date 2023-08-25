@@ -115,9 +115,8 @@ De plus, Nginx est compatible avec les services de certification HTTPS et notamm
 En résumé, si l'entreprise est petite et a besoin d'une solution facile à gérer, performant et sécurisée, Nginx est un excellent choix.
 
 **Cependant**: Les deux autres solutions auraient pu également être envisageables pour Woodytoys, cependant d'autre piste d'architecture aurait été à réévaluer et nous aurions dû nous orienter vers d'autres choix applicatifs.
-
-***
-## Synthèse de la solution finale et de son architecture : 
+#
+# Synthèse de la solution finale et de son architecture : 
 ### Description de l'ensemble et identification des éléments importants de la configuration : 
  - Chercher une image stable et viable de Nginx sur le site de docker.
  - Installation et prise en main.
@@ -130,6 +129,8 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
  - Configuration HTTPS
  - Créations des certificats HTTPS
  - Testing du fonctionnement des sites web en HTTPS.
+
+***
 
 ### Références: 
 - [1] Odoo:
