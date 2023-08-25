@@ -47,11 +47,11 @@ Auteur: Cédric De Dryver | 2TL2
 
 ## Identification des choix architecturaux à poser [5] : 
 
-A quoi faut-il penser ?
+À quoi faut-il penser ?
 
-- ** Positionnement des services** : Les différents services, tels que le serveur web, la base de données et tout service qui pourraient nous être utile, devraient-ils être sur la même instance, et / ou sur le même serveur ? C'est un choix que l'on peut questionner. L'avantage principal de séparer les deux est d'éviter tout risque de faille de sécurité, et ainsi la renforcer. Cela dépendra donc des exigences en termes de sécurité et le budget (demander plus d'instance ou de serveur coûte plus cher à louer et maintenir. On peut également parler de charge de trafic qui pourrait influencer ce choix, si les estimations de charge de trafic sur les sites sont importantes, il est préférable de séparer les services sur plusieurs instances et ou serveurs diffèrent.
+- ** Positionnement des services** : Les différents services, tels que le serveur web, la base de données et tout service qui pourraient nous être utile, devraient-ils être sur la même instance, et / ou sur le même serveur ? C'est un choix que l'on peut questionner. L'avantage principal de séparer les deux est d'éviter tout risque de faille de sécurité, et ainsi la renforcer. Cela dépendra donc des exigences en termes de sécurité et du budget. Demander plus d'instance ou de serveur coûte plus cher à louer et maintenir. On peut également parler de charge de trafic qui pourrait influencer ce choix, si les estimations de charge de trafic sur les sites sont importantes, il est préférable de séparer les services sur plusieurs instances et ou serveurs différents.
 
-- ** Communication inter-services**: La communication entre les services peut se faire en local mais également sur plusieurs serveurs différents. Cependant il est plus simple à faire une connexion locale qu'une connexion distante entre plusieurs services, la sécurité et les performances sera également plus intéressante en local. 
+- ** Communication inter-services**: La communication entre les services peut se faire en local mais également sur plusieurs serveurs différents. Cependant il est plus simple de faire une connexion locale qu'une connexion distante entre plusieurs services, la sécurité et les performances seront également plus intéressantes en local. 
 
 - ** Proxy **: Un proxy est un composant logiciel informatique, qui va être utilisé pour faciliter, surveiller les échanges entre deux hôtes. L'utilisation ici d'un proxy serait utile notamment pour filtrer le trafic malveillant, mettre en cache les requêtes et donc obtenir de meilleures performances. On peut également évoquer la mise en place d'un reverse proxy, qui va faire l'inverse d'un proxy. Il est très pratique dans le cas où plusieurs services web seraient sur un même serveur, car il va gérer lui-même la requête et rediriger vers le bon serveur, en pointant une même adresse IP, tout dépendra du nom de domaine. C'est un avantage niveau sécurité car cela permet de protéger les ressources internes.
 
@@ -61,7 +61,7 @@ Mettre tout sur un serveur, et mettre nos services sur plusieurs instances diff�
 
 Il existe donc 2 options:
 
-1. Tout mettre sur un même serveur : Cette option est plus accessible en matière d'infrastructure, de budget, et de sécurité. Cela dépend de la taille de l'infrastructure, des besoins et attentes en matière de charge des services. Tout sera donc installé sur un même serveur physique ou cloud. Elle est plus légère en matière de budget car cela nécessite qu'un seul serveur (à louer ou acheter), et s'en suit le cout de maintenabilité d'un seul serveur par rapport à plusieurs serveurs. Néanmoins, si une charge de trafic importante est attendue sur les services, alors cette option est à éviter car cela pourrait créer des troubles de performances dans le cas de pics de trafic ou de nombre de requêtes trop importante. Le serveur pourrait faire ce que redoute beaucoup de clients: ne plus savoir répondre intégralement, car les ressources de la machine serait donc partagée.
+1. Tout mettre sur un même serveur : Cette option est plus accessible en matière d'infrastructure, de budget, et de sécurité. Cela dépend de la taille de l'infrastructure, des besoins et attentes en matière de charge des services. Tout sera donc installé sur un même serveur physique ou cloud. Elle est plus légère en matière de budget car cela nécessite qu'un seul serveur (à louer ou acheter), et s'en suit le coût de maintenabilité d'un seul serveur par rapport à plusieurs serveurs. Néanmoins, si une charge de trafic importante est attendue sur les services, alors cette option est à éviter car cela pourrait créer des troubles de performances dans le cas de pics de trafic ou de nombre de requêtes trop importante. Le serveur pourrait faire ce que redoute beaucoup de clients: ne plus savoir répondre intégralement, car les ressources de la machine seraient donc partagée.
 
 2. Répartir les services sur plusieurs serveurs : Une option qui est plus couteuse, mais plus certaine en matière de charge de trafic, de performance et de sécurité. Cela rajoute une couche pour les individus malveillants qui n'auront pas accès a l'intégralité des ressources s'ils arrivent à pénétrer dans un serveur. Les capacités des services seraient décuplées auront une ressource hardware personnelle, et donc il pourrait mieux gérer le trafic même en cas de pic inhabituel. Cependant cela demande plus de travail, que ce soit de l'installation, de maintenance ou de prix d'infrastructure.
 
@@ -115,8 +115,8 @@ De plus, Nginx est compatible avec les services de certification HTTPS et notamm
 En résumé, si l'entreprise est petite et a besoin d'une solution facile à gérer, performant et sécurisée, Nginx est un excellent choix.
 
 **Cependant**: Les deux autres solutions auraient pu également être envisageables pour Woodytoys, cependant d'autre piste d'architecture aurait été à réévaluer et nous aurions dû nous orienter vers d'autres choix applicatifs.
-#
-# Synthèse de la solution finale et de son architecture : 
+
+## Synthèse de la solution finale et de son architecture : 
 ### Description de l'ensemble et identification des éléments importants de la configuration : 
  - Chercher une image stable et viable de Nginx sur le site de docker.
  - Installation et prise en main.
