@@ -132,6 +132,8 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
 
 ***
 ### Vidéo : [https://youtu.be/h8h-wbb7teQ](https://youtu.be/h8h-wbb7teQ)
+
+> Regroupe également la sécurité Web
 ***
 
 ### Références: 
