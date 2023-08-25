@@ -1,1 +1,1 @@
-![Shéma infra](https://postimg.cc/K1GkwLjT)
+![Shéma infra](https://i.postimg.cc/rwW1dNLf/Blank-diagram.png)
