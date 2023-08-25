@@ -5,22 +5,22 @@ Auteur: Cédric De Dryver | 2TL2
 
     - Un site de vente en ligne de type “dynamique” pour permettre un flux de vente en ligne réservée aux revendeurs / partenaires commerciaux de WoodyToys (B2B).
 
-    - Un intranet de type “ERP” pour permettre une meilleure gestion interne ainsi qu‘un espace de travail pour les employées de WoodyToys. Un ERP est un service de plus en plus utilisé dans les entreprises, elle permet de centraliser:
+    - Un intranet de type “ERP” permettant une meilleure gestion interne ainsi qu‘un espace de travail pour les employées de WoodyToys. Un ERP est un service de plus en plus utilisé dans les entreprises, il permet de centraliser:
         - Les contacts,
         - Les bons de ventes générés,
         - Les bons d’achats effectués,
-        - les stocks / produits,
+        - Les stocks / produits,
         - La gestion du personnel,
         - Le CRM & des leads,
         - La gestion de la comptabilité
         - Et plus encore…
             
-            Un ERP permet de mieux visualiser plusieurs données (parfois imbriquées entre elles) sans avoir besoin de compétences technique & que ce soit lu simple que de naviguer entre plusieurs feuilles d’un tableur (comme par exemple Excel). Elle permet également de voir les évolutions des données au fil du temps[^1].
+            Un ERP permet de mieux visualiser plusieurs données (parfois imbriquées entre elles) sans avoir besoin de compétences techniques et moins fastidieux que de naviguer entre plusieurs feuilles d’un tableur (comme par exemple Excel). Il permet également de voir les évolutions des données au fil du temps[^1].
             
 - Mise en place d’une base de données:
     - Cette base de données sera utilisée pour le site de vente en ligne ainsi que pour l’intranet. Elle servira de base de données communes à ces 2 services.
 
-## Identification des besoins technique des demandes fonctionnelles énoncé ci-dessus:**
+## Identification des besoins techniques des demandes fonctionnelles énoncées ci-dessus:**
 
 - Site internet vitrine de type “statique”:
 
@@ -28,9 +28,9 @@ Auteur: Cédric De Dryver | 2TL2
 
     - **Affichage**: L’affichage, principalement géré par le CSS, devra être simple, agréable et attirant pour l’utilisateur. L’utilisation de la librairie gratuite Bootstrap est recommandée pour cette tâche.
 
-    - **Expérience** Utilisateur: L’utilisateur devra pouvoir s’y retrouver facilement, donc pas une multitude de pages inutiles. Un accueil, une liste de produits & un About Us sera suffisant. La navigation dans le site doit se faire simplement & qu’elle soit très rapide. Pensez également aux personnes à handicap.
+    - **Expérience Utilisateur**: L’utilisateur devra pouvoir s’y retrouver facilement, donc pas une multitude de pages inutiles. Un accueil, une liste de produits & un About Us sera suffisant. La navigation dans le site doit se faire simplement et être très rapide. Pensez également aux personnes à handicap.
 
-    - **Sécurité**: Un certificat SSL est fortement recommandé pour ce site. Un simple site HTTPS est un facteur de sécurité du point de vue des clients, si ce facteur n’est pas présent, cela pourrait engendrer une perte de lead / vente, car le client n’aurait pas confiance (Ref 2.). Il faut également que le site soit accessible au grand public, et donc de le mettre dans une zone prévue à cet effet, comme par exemple une zone DMZ qui permettra au grand public d’accéder au site, tout en renforçant la sécurité en plaçant un pare-feu entre la zone DMZ et la zone interne. (Ref 3).
+    - **Sécurité**: Un certificat SSL est fortement recommandé pour ce site. Un simple site HTTPS est un facteur de sécurité du point de vue des clients. Si ce facteur n’est pas présent, cela pourrait engendrer une perte de lead / vente, car le client n’aurait pas confiance (Ref 2.). Il faut également que le site soit accessible au grand public, et donc de le mettre dans une zone prévue à cet effet, comme par exemple une zone DMZ qui permettra au grand public d’accéder au site, tout en renforçant la sécurité en plaçant un pare-feu entre la zone DMZ et la zone interne. (Ref 3).
 
 - Site internet vente en ligne de type “dynamique”:
 
@@ -132,9 +132,18 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
  - Testing du fonctionnement des sites web en HTTPS.
 
 ### Références: 
-
-[^1]: My reference.
-- [5^] https://kinsta.com/fr/blog/architecture-application-web/
+- [1] Odoo:
+    - _Le logiciel ERP: un meilleur contrôle de tous vos processus d'entreprise_ (s. d) [https://www.afas.be/fr/blog/un-systeme-erp](https://www.afas.be/fr/blog/un-systeme-erp?gclid=Cj0KCQjw2qKmBhCfARIsAFy8buLYKsH4F6if9rsWeEInf-TChPsoR-pnhVdx56Xd0KCo6o4UBHOiSo4aAu8WEALw_wcB)
+    - _Odoo About Us_ (s. d) [https://www.odoo.com/fr_FR/page/about-us](https://www.odoo.com/fr_FR/page/about-us)
+- [2] SSL: 
+     - _Qu'est-ce que le SSL ? | Définition du SSL_ (s. d.) [https://www.cloudflare.com/fr-fr/learning/ssl/what-is-ssl/](https://www.cloudflare.com/fr-fr/learning/ssl/what-is-ssl/)
+     - _Tout savoir sur les certificats SSL ou TLS_ (s. d.) [https://www.certeurope.fr/blog/tout-savoir-sur-les-certificats-ssl/](https://www.certeurope.fr/blog/tout-savoir-sur-les-certificats-ssl/)
+- [3] DMZ:
+     - _Qu'est-ce qu'une zone démilitarisée (DMZ) ?_ (s. d.) [https://fr.barracuda.com/support/glossary/dmz-network](https://fr.barracuda.com/support/glossary/dmz-network)
+- [4] Trusted Zone:
+     - _Trusted Zone_ (s. d.) [https://sc1.checkpoint.com/documents/R80.40/SmartEndpoint_OLH/EN/Topics-EPSG/AccessZonesPolicy-trusted-zone.html](https://sc1.checkpoint.com/documents/R80.40/SmartEndpoint_OLH/EN/Topics-EPSG/AccessZonesPolicy-trusted-zone.html)
+- [5] Architecture web:
+     - Kumar Harsh (13 octobre 2022), _Qu’est-ce que l’architecture d’applications web ? Décomposer une application web_ [https://kinsta.com/fr/blog/architecture-application-web/](https://kinsta.com/fr/blog/architecture-application-web/)
 6 -https://docs.docker.com/network/
 
 tableau
