@@ -15,7 +15,7 @@ Auteur: Cédric De Dryver | 2TL2
         - La gestion de la comptabilité
         - Et plus encore…
             
-            Un ERP permet de mieux visualiser plusieurs données (parfois imbriquées entre elles) sans avoir besoin de compétences techniques et moins fastidieux que de naviguer entre plusieurs feuilles d’un tableur (comme par exemple Excel). Il permet également de voir les évolutions des données au fil du temps[^1].
+            Un ERP permet de mieux visualiser plusieurs données (parfois imbriquées entre elles) sans avoir besoin de compétences techniques et moins fastidieux que de naviguer entre plusieurs feuilles d’un tableur (comme par exemple Excel). Il permet également de voir les évolutions des données au fil du temps[1].
             
 - Mise en place d’une base de données:
     - Cette base de données sera utilisée pour le site de vente en ligne ainsi que pour l’intranet. Elle servira de base de données communes à ces 2 services.
@@ -30,22 +30,22 @@ Auteur: Cédric De Dryver | 2TL2
 
     - **Expérience Utilisateur**: L’utilisateur devra pouvoir s’y retrouver facilement, donc pas une multitude de pages inutiles. Un accueil, une liste de produits & un About Us sera suffisant. La navigation dans le site doit se faire simplement et être très rapide. Pensez également aux personnes à handicap.
 
-    - **Sécurité**: Un certificat SSL est fortement recommandé pour ce site. Un simple site HTTPS est un facteur de sécurité du point de vue des clients. Si ce facteur n’est pas présent, cela pourrait engendrer une perte de lead / vente, car le client n’aurait pas confiance (Ref 2.). Il faut également que le site soit accessible au grand public, et donc de le mettre dans une zone prévue à cet effet, comme par exemple une zone DMZ qui permettra au grand public d’accéder au site, tout en renforçant la sécurité en plaçant un pare-feu entre la zone DMZ et la zone interne. (Ref 3).
+    - **Sécurité**: Un certificat SSL est fortement recommandé pour ce site. Un simple site HTTPS est un facteur de sécurité du point de vue des clients. Si ce facteur n’est pas présent, cela pourrait engendrer une perte de lead / vente, car le client n’aurait pas confiance [2]. Il faut également que le site soit accessible au grand public, et donc de le mettre dans une zone prévue à cet effet, comme par exemple une zone DMZ qui permettra au grand public d’accéder au site, tout en renforçant la sécurité en plaçant un pare-feu entre la zone DMZ et la zone interne. [3].
 
 - Site internet vente en ligne de type “dynamique”:
 
-    - **Conception:** Site dynamique qui requiert du développement dans le langage suivant: PHP (déterminé dans le cahier des charges). Ce site servira aa afficher et vendre des produits de WoodyToys en ligne, cela nécessite donc un compte client et donc une gestion d’utilisateur. Les pages dynamiques communiqueront avec une base de données MySql (déterminé également dans le cahier des charges).
+    - **Conception:** Site dynamique qui requiert du développement dans le langage suivant: PHP (déterminé dans le cahier des charges). Ce site servira à afficher et vendre des produits de WoodyToys en ligne, cela nécessite donc un compte client et donc une gestion d’utilisateur. Les pages dynamiques communiqueront avec une base de données MySql (déterminé également dans le cahier des charges).
 
-    - **Affichage**: Il va falloir mettre en place une gestion de compte, afin que les clients et autres utilisateurs peut consulter & gérer leurs données personnelles. Les clients devront pouvoir voir une description du produit ainsi qu’une ou plusieurs photos du produit. L’utilisation de la librairie gratuite Bootstrap est également recommandée pour cette tâche.
+    - **Affichage**: Il va falloir mettre en place une gestion de compte, afin que les clients et autres utilisateurs puisseny consulter & gérer leurs données personnelles. Les clients devront pouvoir voir une description du produit ainsi qu’une ou plusieurs photos du produit. L’utilisation de la librairie gratuite Bootstrap est également recommandée pour cette tâche.
 
-    - **Expérience Utilisateur:** L’Utilisateur devra donc avoir accès aux données de son compte. Les produits devront être affichés sous forme de liste, trié et avoir une fonctionnalité de recherche par nom, et il doit être possible de consulter toutes les informations d’un produit si l’on souhaite (via un bouton sur la liste des produits par exemple), ainsi qu’un système pour sélectionner les produits que l’utilisateur souhaite acheter. Il devra y avoir un onglet “panier” pour retrouver les articles sélectionnés, afin de pouvoir confirmer la commande et procéder au paiement.
+    - **Expérience Utilisateur:** L’Utilisateur devra donc avoir accès aux données de son compte. Les produits devront être affichés sous forme de liste avec des fonctionnalité de recherche par nom et de tri. Il doit être possible de consulter toutes les informations d’un produit si l’on souhaite (via un bouton sur la liste des produits par exemple), ainsi que de sélectionner les produits que l’utilisateur souhaite acheter. Il devra y avoir un onglet “panier” pour retrouver les articles sélectionnés, afin de pouvoir confirmer la commande et procéder au paiement.
 
     - **Base de données:** Ce site internet devra recevoir les informations de la base de données internet en MySql. Elle devra pouvoir rechercher les informations des comptes clients, les produits qui seront affichés et possible d’acheter. Le site générera également des données telles que les paniers des clients, et les bons de commande. La gestion des comptes clients et la gestion des commandes se fera via l’ERP.
 
-    - **Sécurité:** Comme il y a une gestion d’utilisateurs & un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel à la base de données qui se trouvera dans une zone plus sécurisée, comme une “Trusted Zone”. (Ref 4.)
+    - **Sécurité:** Comme il y a une gestion d’utilisateurs & un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel à la base de données qui se trouvera dans une zone plus sécurisée, comme une “Trusted Zone”. [4]
 
 
-## Identification des choix architecturaux à poser [^5] : 
+## Identification des choix architecturaux à poser [5] : 
 
 A quoi faut-il penser ?
 
@@ -144,10 +144,18 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
      - _Trusted Zone_ (s. d.) [https://sc1.checkpoint.com/documents/R80.40/SmartEndpoint_OLH/EN/Topics-EPSG/AccessZonesPolicy-trusted-zone.html](https://sc1.checkpoint.com/documents/R80.40/SmartEndpoint_OLH/EN/Topics-EPSG/AccessZonesPolicy-trusted-zone.html)
 - [5] Architecture web:
      - Kumar Harsh (13 octobre 2022), _Qu’est-ce que l’architecture d’applications web ? Décomposer une application web_ [https://kinsta.com/fr/blog/architecture-application-web/](https://kinsta.com/fr/blog/architecture-application-web/)
-6 -https://docs.docker.com/network/
+     - (15 février 2021) _Architecture d'application Web : bonnes pratiques et guides_ [https://blog.osmova.com/architecture-application-web/](https://blog.osmova.com/architecture-application-web/)
+- [6] Network Docker:
+     - _Networking overview_ (s. d.) [https://docs.docker.com/network/](https://docs.docker.com/network/)
+- [7] Reverse Proxy:
+    - _Qu'est-ce qu'un proxy inverse ? | Explication des serveurs proxy_ (s. d.) [https://www.cloudflare.com/fr-fr/learning/cdn/glossary/reverse-proxy/](https://www.cloudflare.com/fr-fr/learning/cdn/glossary/reverse-proxy/)
 
-tableau
-https://access.redhat.com/documentation/fr-fr/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_setting-apache-http-server
-https://fr.wikipedia.org/wiki/Apache_Software_Foundation
+- [8] Nginx:
+- [9] Apache:
+    - _1.12. Travailler avec les modules Apache_ (s. d.) [https://access.redhat.com/documentation](https://access.redhat.com/documentation/fr-fr/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_setting-apache-http-server)
+    - Wikipédia (11 mai 2023), _Apache Software Foundation_ [https://fr.wikipedia.org/wiki/Apache_Software_Foundation](https://fr.wikipedia.org/wiki/Apache_Software_Foundation)
+- [10] Lighttp:
+    - _Lighttpd_ (s. d.) [https://progsoft.net/fr/software/lighttpd](https://progsoft.net/fr/software/lighttpd)
+
 https://progsoft.net/fr/software/lighttpd
 http://nginx.org/en/docs/windows.html
