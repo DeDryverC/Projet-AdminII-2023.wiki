@@ -20,5 +20,12 @@ Nous possèdons également un nom de domain et un serveur virtuel privé.
     - Compte Utilisateurs
         - Mot de passe en clair
         - Rainbow tables
+
+## Choses mises en place:
+- Serveur Web:
+    - Certificat SSL
+- Site Web:
+    - Input anti injection sql
+
  
  
