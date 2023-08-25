@@ -42,7 +42,7 @@ Auteur: Cédric De Dryver | 2TL2
 
     - **Base de données:** Ce site internet devra recevoir les informations de la base de données internet en MySql. Elle devra pouvoir rechercher les informations des comptes clients, les produits qui seront affichés et possible d’acheter. Le site générera également des données telles que les paniers des clients, et les bons de commande. La gestion des comptes clients et la gestion des commandes se fera via l’ERP.
 
-    - **Sécurité:** Comme il y a une gestion d’utilisateurs & un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel à la base de données qui se trouvera dans une zone plus sécurisée, comme une “Trusted Zone”. [4]
+    - **Sécurité:** Comme il y a une gestion d’utilisateurs et un système de vente, la sécurité doit être accrue. Comme pour le site vitrine, nous allons avoir besoin d’un certificat SSL. Le site se trouvera également dans la zone DMZ mais fera appel à la base de données qui se trouvera dans une zone plus sécurisée, comme une “Trusted Zone”. [4]
 
 
 ## Identification des choix architecturaux à poser [5] : 
@@ -151,11 +151,15 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
     - _Qu'est-ce qu'un proxy inverse ? | Explication des serveurs proxy_ (s. d.) [https://www.cloudflare.com/fr-fr/learning/cdn/glossary/reverse-proxy/](https://www.cloudflare.com/fr-fr/learning/cdn/glossary/reverse-proxy/)
 
 - [8] Nginx:
+    - _nginx for Windows_ (s. d.) [http://nginx.org/en/docs/windows.html](http://nginx.org/en/docs/windows.html)
+    - _Nginx vs Apache_ (4 Octobre 2018) [https://www.keycdn.com/support/nginx-vs-apache](https://www.keycdn.com/support/nginx-vs-apache)
+    - Wikipédia (4 juillet 2023) _Apache HTP Server_ [https://fr.wikipedia.org/wiki/NGINX](https://fr.wikipedia.org/wiki/NGINX)
 - [9] Apache:
     - _1.12. Travailler avec les modules Apache_ (s. d.) [https://access.redhat.com/documentation](https://access.redhat.com/documentation/fr-fr/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_setting-apache-http-server)
     - Wikipédia (11 mai 2023), _Apache Software Foundation_ [https://fr.wikipedia.org/wiki/Apache_Software_Foundation](https://fr.wikipedia.org/wiki/Apache_Software_Foundation)
+    - Wikipédia (9 février 2023) _Apache HTP Server_ [https://fr.wikipedia.org/wiki/Apache_HTTP_Server](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
+
 - [10] Lighttp:
     - _Lighttpd_ (s. d.) [https://progsoft.net/fr/software/lighttpd](https://progsoft.net/fr/software/lighttpd)
+    - Wikipédia (16 février 2020), _Lighttpd_ [https://fr.wikipedia.org/wiki/Lighttpd](https://fr.wikipedia.org/wiki/Lighttpd)
 
-https://progsoft.net/fr/software/lighttpd
-http://nginx.org/en/docs/windows.html
