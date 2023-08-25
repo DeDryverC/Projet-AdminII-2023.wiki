@@ -131,6 +131,8 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
  - Testing du fonctionnement des sites web en HTTPS.
 
 ***
+### Vidéo : [https://youtu.be/h8h-wbb7teQ](https://youtu.be/h8h-wbb7teQ)
+***
 
 ### Références: 
 - [1] Odoo:
